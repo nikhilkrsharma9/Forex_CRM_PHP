@@ -1,0 +1,28 @@
+.avatar img {
+    width: 20px;
+  }
+  body.vertical-layout.vertical-menu-modern.menu-expanded .main-menu .navigation li.has-sub > a:not(.mm-next)::after {
+    content: "";
+  }
+  .vertical-overlay-menu .main-menu .navigation li.has-sub > a:not(.mm-next)::after {
+    content: "";
+  }
+  .menu_down_arrow{
+    float: right;
+  }
+  .action_details_btn{
+    background: #3d75fb;
+    color: #fff;
+    padding: 1px 11px;
+    border-radius: 3px;
+    font-size: 18px;
+    font-weight: bold;
+  }
+  .action_delete_btn{
+    background: #f22121;
+    color: #fff;
+    padding: 1px 11px;
+    border-radius: 3px;
+    font-size: 18px;
+    font-weight: bold;
+  }
